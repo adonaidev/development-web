@@ -1,0 +1,252 @@
+
+
+    /* reset basique que jai copie sur internet */
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    /* le fond de toute la page */
+    body {
+      font-family: 'Lato', sans-serif;
+      background-color: white;
+      color: #333333;
+    }
+
+    /* ---- la barre de navigation en haut ---- */
+    .barre-nav {
+      background-color: white;
+      border-bottom: 1px solid #dddddd;
+      padding: 15px;
+      text-align: center;
+    }
+
+    /* le nom dans la nav */
+    .barre-nav h1 {
+      font-size: 22px;
+      font-weight: 700;
+      color: #111;
+      display: inline;
+      margin-right: 40px;
+    }
+
+    /* les liens de la nav */
+    .barre-nav a {
+      text-decoration: none;
+      color: #555;
+      margin: 0 15px;
+      font-size: 14px;
+    }
+
+    /* quand on passe la souris sur un lien */
+    .barre-nav a:hover {
+      color: black;
+    }
+
+    /* ---- la section principale avec la photo et le texte ---- */
+    .section-principale {
+      max-width: 900px;
+      margin: 80px auto; /* centrer horizontalement avec auto */
+      padding: 0 20px;
+      display: flex;
+      gap: 60px;
+      align-items: flex-start;
+    }
+
+    /* la photo de profil */
+    .ma-photo {
+      width: 220px;
+      height: 220px;
+      border-radius: 50%; /* rond */
+      object-fit: cover;
+      flex-shrink: 0; /* empeche la photo de retrecir */
+      background-color: #e8e8e8; /* gris si pas de photo */
+    }
+
+    /* le bloc de texte a droite de la photo */
+    .bloc-texte {
+      flex: 1;
+    }
+
+    /* mon prenom et nom en grand */
+    .bloc-texte h2 {
+      font-size: 38px;
+      font-weight: 300; /* fin comme sur le site */
+      color: #111;
+      margin-bottom: 5px;
+    }
+
+    /* le sous titre avec mon metier */
+    .sous-titre {
+      font-size: 16px;
+      color: #888;
+      margin-bottom: 25px;
+      font-weight: 300;
+    }
+
+    /* le paragraphe de presentation */
+    .texte-presentation {
+      font-size: 15px;
+      line-height: 1.9;
+      color: #444;
+      max-width: 520px;
+    }
+
+    /* les boutons en bas du texte */
+    .boutons {
+      margin-top: 30px;
+      display: flex;
+      gap: 15px;
+    }
+
+    /* style de chaque bouton */
+    .bouton {
+      padding: 10px 22px;
+      border: 1px solid #333;
+      text-decoration: none;
+      color: #333;
+      font-size: 13px;
+      font-family: 'Lato', sans-serif;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    /* hover bouton */
+    .bouton:hover {
+      background-color: #333;
+      color: white;
+    }
+
+    /* ---- separateur entre les sections ---- */
+    .ligne {
+      width: 60px;
+      height: 2px;
+      background-color: #333;
+      margin: 0 auto 15px auto;
+    }
+
+    /* ---- titre de section genre "Compétences" ---- */
+    .titre-section {
+      text-align: center;
+      font-size: 13px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #888;
+      margin-bottom: 5px;
+    }
+
+    /* ---- section competences ---- */
+    .section-competences {
+      max-width: 700px;
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    /* entete de la section competences */
+    .entete-section {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    /* les competences en grille */
+    /* jai utilise flex parce que je sais pas encore faire grid */
+    .grille-competences {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    /* chaque bloc de competence */
+    .bloc-competence {
+      border: 1px solid #ddd;
+      padding: 25px 30px;
+      width: 180px;
+      text-align: center;
+    }
+
+    /* le titre de chaque competence */
+    .bloc-competence h4 {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    /* les sous-items */
+    .bloc-competence p {
+      font-size: 13px;
+      color: #666;
+      line-height: 1.6;
+    }
+
+    /* ---- section formation ---- */
+    /* jai copie le style de la section competences a peu pres -->
+    .section-formation {
+      max-width: 700px;
+      margin: 60px auto;
+      padding: 0 20px;
+      border-top: 1px solid #eee;
+      padding-top: 60px;
+    }
+
+    /* chaque ligne de formation */
+    .item-formation {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 25px;
+      padding-bottom: 25px;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .item-formation:last-child {
+      border-bottom: none; /* pas de ligne sur le dernier */
+    }
+
+    .formation-gauche h3 {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .formation-gauche p {
+      font-size: 13px;
+      color: #777;
+    }
+
+    .formation-droite {
+      font-size: 13px;
+      color: #aaa;
+      text-align: right;
+      white-space: nowrap; /* empeche le texte de couper */
+      padding-left: 20px;
+    }
+
+    /* ---- section contact en bas ---- */
+    .section-contact {
+      background-color: #f9f9f9;
+      padding: 60px 20px;
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    .section-contact p {
+      font-size: 14px;
+      color: #555;
+      margin-top: 10px;
+    }
+
+    /* email cliquable */
+    .section-contact a {
+      color: #333;
+    }
+
+    /* ---- le footer tout en bas ---- */
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 11px;
+      color: #bbb;
+      border-top: 1px solid #eee;
+    }
